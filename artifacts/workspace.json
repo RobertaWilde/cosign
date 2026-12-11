@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid82191",
+  "B": "/home/dev/feedback/uid82191",
+  "sha": "9d18c34294ec9916f0129b36354d56ca4278f81a",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "sigstore",
+    "repo": "cosign",
+    "sha": "9d18c34294ec9916f0129b36354d56ca4278f81a"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "cosign",
+    "cloneUrl": "https://github.com/RobertaWilde/cosign.git"
+  },
+  "at": "2026-12-11T22:39:11.842Z"
+}
